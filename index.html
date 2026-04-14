@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoja de Vida - Caren Ruiz</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { background: #eef2f7; }
+
+/* TARJETAS */
+.card { 
+    border-radius:15px; 
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* NAVBAR */
+.navbar { background:#0d6efd; }
+.navbar a { color:white!important; }
+
+/* ANIMACION */
+.detalle { 
+    background:#fff; 
+    padding:20px; 
+    border-radius:12px; 
+    margin-top:15px; 
+    animation:fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+from { opacity:0; transform:translateY(10px);} 
+to { opacity:1; transform:translateY(0);}
+}
+
+/* IMAGEN PERFIL */
+.img-perfil {
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #0d6efd;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<a class="navbar-brand text-white">Caren Ruiz</a>
+<div>
+<a class="nav-link d-inline" href="#perfil">Perfil</a>
+<a class="nav-link d-inline" href="#formacion">Formación</a>
+<a class="nav-link d-inline" href="#habilidades">Habilidades</a>
+<a class="nav-link d-inline" href="#experiencia">Experiencia</a>
+<a class="nav-link d-inline" href="#contacto">Contacto</a>
+</div>
+</div>
+</nav>
+
+<div class="container py-4">
+
+<!-- PERFIL -->
+<div id="perfil" class="card p-4 mb-4 text-center">
+    <h3>CAREN JHOSELINY RUIZ VILLCA</h3>
+    <h3>Teléfono: 67588375</h3>
+    <h3>Correo: carenruizvillca@gmail.com</h3>
+
+<img src="fotos/fotocv.jpeg" class="img-perfil mb-3">
+
+<h3>Perfil Profesional</h3>
+
+<p>
+Estudiante de Sistemas Informáticos con formación complementaria en Procesos Metalúrgicos y Químicos, lo que me permite contar con una visión técnica integral y multidisciplinaria. Poseo conocimientos en programación, soporte técnico, herramientas digitales, diseño gráfico básico y gestión de redes sociales orientadas al área tecnológica.
+Me destaco por mi capacidad de aprendizaje rápido, pensamiento analítico y resolución de problemas, así como por mi creatividad en el desarrollo de contenido digital. Tengo experiencia en el uso de herramientas como Photoshop, edición de video y fundamentos de redes informáticas.
+Soy una persona responsable, organizada y proactiva, con habilidades para el trabajo en equipo y adaptación a nuevos entornos tecnológicos. Busco formar parte de una organización donde pueda aplicar mis conocimientos, fortalecer mis habilidades técnicas y aportar al logro de objetivos institucionales.
+</p>
+
+</div>
+
+<!-- FORMACION -->
+
+
+<div id="formacion" class="card p-4 mb-4">
+<h3>Formación Académica</h3>
+
+<ul>
+<li>Sistemas Informáticos (en curso)
+Instituto Tecnológico Bolivia Mar
+2025 – 2027
+
+2021</li>
+<li>Técnico en Procesos Metalúrgicos y Químicos
+Instituto de Educación Superior CETEMIN
+2022</li>
+<li>Educación Secundaria Completa
+U.E. Adventista Shalom
+2021</li>
+</ul>
+
+<h4>Capacitaciones</h4>
+<ul>
+<li>Certificación en Instalación de Software Libre (FLISOL 2025) y Taller de Git Básico</li>
+<li>Certificación en Tecnologías Digitales – CETEMIN (2022)</li>
+<li>Certificación de Inglés – Cambridge University (2022)</li>
+<li>Certificado en Primeros Auxilios Básicos – CETEMIN (2022)</li>
+<li>Certificado en Liderazgo Personal y Profesional – CETEMIN (2022)</li>
+</ul>
+
+</div>
+
+<!-- HABILIDADES -->
+<div id="habilidades" class="card p-4 mb-4">
+<h3>Habilidades Técnicas</h3>
+
+<div class="text-center mb-3">
+<button class="btn btn-primary m-1" onclick="mostrar('prog')">Programación</button>
+<button class="btn btn-primary m-1" onclick="mostrar('soporte')">Soporte</button>
+<button class="btn btn-primary m-1" onclick="mostrar('redes')">Redes</button>
+<button class="btn btn-primary m-1" onclick="mostrar('diseno')">Diseño gráfico</button>
+<button class="btn btn-primary m-1" onclick="mostrar('social')">Gestión de redes sociales</button>
+<button class="btn btn-primary m-1" onclick="mostrar('metalurgia')">Procesos metalurgicos</button>
+<button class="btn btn-primary m-1" onclick="mostrar('quimico')">Analisi quimico</button>
+<button class="btn btn-primary m-1" onclick="mostrar('muestreo')">Muestreo</button>
+<button class="btn btn-primary m-1" onclick="mostrar('preparacion de muestra')">Preparacion de muestra</button>
+<button class="btn btn-primary m-1" onclick="mostrar('seguridad industrial')">Seguridad industrial</button>
+
+</div>
+
+<div id="contenido"></div>
+
+</div>
+
+<!-- HABILIDADES PERSONALES -->
+<div class="card p-4 mb-4">
+<h3>Habilidades Personales</h3>
+
+<ul>
+<li>Aprendizaje autónomo</li>
+<li>Adaptabilidad a nuevas tecnologías</li>
+<li>Proactividad e iniciativa</li>
+<li>Organización y responsabilidado</li>
+<li>Trabajo en equipo</li>
+<li>Creatividad para la resolución de problemas</li>
+</ul>
+
+</div>
+
+<!-- EXPERIENCIA -->
+<div id="experiencia" class="card p-4 mb-4">
+<h3>Experiencia Laboral</h3>
+
+<ul>
+<li>Apoyo en procesos metalúrgicos</li>
+<li>Muestreo y preparación</li>
+<li>Análisis y control de calidad</li>
+<li>Prácticas / Experiencia en EFSRT
+Apoyo en actividades técnicas relacionadas al área de procesos metalúrgicos y/o laboratorio.
+Participación en tareas de muestreo y preparación de materiales.
+Colaboración en análisis básicos y control de calidad.
+Cumplimiento de normas de seguridad y trabajo en equipo en entornos técnicos.</li>
+</ul>
+
+</div>
+
+<!-- REFERENCIAS -->
+<div class="card p-4 mb-4">
+<h3>Referencias</h3>
+<p>Ing. Carlos Chávez<br>Tel: 943536061</p>
+</div>
+
+<!-- CONTACTO -->
+<div id="contacto" class="text-center">
+<button class="btn btn-danger" onclick="abrirFormulario()">Contáctame</button>
+</div>
+
+</div>
+
+<!-- FORMULARIO -->
+<div id="formulario" class="container" style="display:none;">
+<div class="card p-4 mt-4">
+<h4>Formulario de Contacto</h4>
+
+<input class="form-control mb-2" placeholder="Nombre">
+<input class="form-control mb-2" placeholder="Correo">
+<input class="form-control mb-2" placeholder="Celular">
+<textarea class="form-control mb-2" placeholder="Mensaje"></textarea>
+
+<button class="btn btn-primary">Enviar</button>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function mostrar(tipo){
+let c = document.getElementById('contenido');
+
+if(tipo==='prog'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Programación</h5>
+<p>Algoritmos y lógica.</p>
+<p>Se realiza:oElaboré algoritmos y programas básicos para la resolución de problemas académicos..</p>
+<img src="fotos/pro.png" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='soporte'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Soporte Técnico</h5>
+<p>Mantenimiento de equipos.</p>
+<p>Se realiza:o instalación de sistemas operativos, mantenimiento y solución de fallas en equipos..</p>
+<img src="fotos/soporte.png" class="img-fluid mt-2"  style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='redes'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Redes</h5>
+<p>Configuración WiFi y LAN.</p>
+<p>Se realiza:o conexiones a redes WiFi y LAN asegurando el correcto acceso a internet..</p>
+<img src="fotos/redes1.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='diseno'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Diseño gráfico</h5>
+<p>Uso de Photoshop.</p>
+<p>Se realiza:o material gráfico como afiches y publicaciones digitales..</p>
+<img src="fotos/diseño.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='social'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Redes sociales</h5>
+<p>Gestión de contenido.</p>
+<p>Se realiza:oGestioné publicaciones y seguimiento básico de interacción en redes sociales..</p>
+<img src="fotos/sociales.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='metalurgia'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Procesos metalúrgicos</h5>
+<p>Trabajo con minerales.</p>
+<p>Se realiza:oApoyé en procesos de trituración y molienda de minerales..</p>
+<img src="fotos/procesos.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='quimico'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Análisis químico</h5>
+<p>Trabajo en laboratorio.</p>
+<p>Se realiza:análisis básicos en laboratorio para determinar composición de muestras..</p>
+<img src="fotos/quimico.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='muestreo'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Muestreo</h5>
+<p>Toma de muestras.</p>
+<p>Se realiza:Ejecuté toma de muestras asegurando su representatividad..</p>
+<img src="fotos/muestreo.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='preparacion de muestra'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Preparación</h5>
+<p>Preparación de muestras.</p>
+<p>Se realiza:Preparé muestras mediante secado, trituración y molienda..</p>
+<img src="fotos/preparacion.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+if(tipo==='seguridad industrial'){
+c.innerHTML = `
+<div class='detalle'>
+<h5>Seguridad</h5>
+<p>Uso de EPP.</p>
+<p>Se realiza:oApliqué normas de seguridad y uso adecuado de EPP en actividades técnicas..</p>
+<img src="fotos/seguridad.jpeg" class="img-fluid mt-2" style="width:400px; height:400px; object-fit:cover;">
+</div>`;
+}
+
+}
+
+function abrirFormulario(){
+document.getElementById('formulario').style.display='block';
+document.getElementById('formulario').scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
